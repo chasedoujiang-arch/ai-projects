@@ -1,0 +1,26 @@
+{
+  "2": {
+    "advanced_accuracy": 0.2243676603432701,
+    "advanced_precision": 0.32248565276614577,
+    "advanced_recall": 0.4032972990737625,
+    "basic_accuracy": 0.6199965343961186,
+    "basic_precision": 0.7648246646451982,
+    "basic_recall": 0.7331904525515968
+  },
+  "4": {
+    "advanced_accuracy": 0.18283650609046947,
+    "advanced_precision": 0.26454367124728084,
+    "advanced_recall": 0.29045199785313214,
+    "basic_accuracy": 0.6637773722627737,
+    "basic_precision": 0.7677933584004881,
+    "basic_recall": 0.7135046583821346
+  },
+  "6": {
+    "advanced_accuracy": 0.5144554455445545,
+    "advanced_precision": 0.6663426268067043,
+    "advanced_recall": 0.5748824826501623,
+    "basic_accuracy": 0.6418526641723649,
+    "basic_precision": 0.8100025340799347,
+    "basic_recall": 0.646333132753551
+  }
+}
